@@ -12,7 +12,7 @@ San Jose, CA · Open to relocation · Open to Data Engineering & Analytics roles
 
 ## 👋 About Me
 
-- 🧑‍💻 Data Engineer with 4+ years of experience building cloud data platforms for banking, payments, and commercial clients. Currently at NTT DATA, previously at Wipro.
+- 🧑‍💻 Data Engineer with experience building cloud data platforms for banking, payments, and commercial clients.
 - 🔧 I build batch and near-real-time ETL/ELT pipelines using SQL, Python, PySpark, Airflow, Apache Beam, and Kafka, with a focus on CDC, dimensional modeling, data quality, and performance optimization.
 - ☁️ Hands-on with AWS (Glue, S3, DMS, Redshift, Athena), GCP (BigQuery, Dataflow, Dataproc, Pub/Sub, Cloud Spanner), and Snowflake.
 - 🎓 M.S. Applied Data Intelligence, San José State University (May 2026) · B.Tech Computer Science and Engineering, Dr. Babasaheb Ambedkar Technological University (2022).
