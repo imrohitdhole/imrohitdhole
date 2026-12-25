@@ -78,7 +78,6 @@ San Jose, CA · Open to relocation · Open to Data Engineering & Analytics roles
 ## 💼 Experience
 
 ### Wipro Limited — Project Engineer (Data Engineer)
-*India · Dec 2022 – Jul 2024*
 
 **Lloyds Banking Group · Payments Data Platform**
 - Delivered sub-minute payment-data availability in Cloud Spanner and BigQuery and cut end-to-end latency by ~25% by building and tuning Python and Apache Beam ingestion pipelines (measured with Dataflow metrics and Kafka consumer-lag dashboards).
@@ -90,12 +89,6 @@ San Jose, CA · Open to relocation · Open to Data Engineering & Analytics roles
 - Reduced FTPS and SharePoint batch-ingestion turnaround from hours to minutes by partitioning source data, parallelizing PySpark processing on Dataproc and optimizing incremental loads.
 - Cut manual reconciliation effort by ~50% with Python and SQL validation, deduplication, schema checks, structured error handling and automated alerts for JSON-based PostgreSQL loads.
 - Enabled near-real-time reporting across sales, product mapping and payments with Airflow-orchestrated ETL/ELT and Pub/Sub ingestion into partitioned BigQuery tables and PostgreSQL.
-
-### UL Solutions — SAR Intern
-*Fremont, CA · May 2026 – Aug 2026*
-
-- Validated SAR (Specific Absorption Rate) test data for 60+ wireless devices, reconciling 8–10 measurements per device against test plans, datasheets and FCC SAR test methods, and escalating inconsistencies before sign-off.
-- Prepared 500+ analysis-ready measurement records as structured inputs for engineering compliance reviews.
 
 ---
 
